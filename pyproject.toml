@@ -1,0 +1,36 @@
+[project]
+name = "training-data-driven-v1-model"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bmtk",
+    "evox",
+    "flax<0.12",
+    "h5py>=3.15.1",
+    "jax[cuda]==0.6.2",
+    "nbformat>=5.10.4",
+    "numpy>=2.3.5",
+    "pandas>=2.3.3",
+    "plotly>=6.6.0",
+    "seaborn>=0.13.2",
+    "tqdm>=4.67.1",
+]
+
+[tool.uv.sources]
+bmtk = { git = "https://github.com/franzscherr/bmtk.git", rev = "f_dev" }
+evox = { git = "https://github.com/EMI-Group/evox.git", rev = "v0.9.1-dev" }
+
+[tool.ruff]
+line-length = 80
+
+[tool.yapf]
+based_on_style = "google"
+column_limit = 80
+
+[tool.isort]
+profile = "google"
+line_length = 80
+known_first_party = ["discovery", "rediscovery"]
+use_parentheses = true

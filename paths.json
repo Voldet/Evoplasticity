@@ -1,0 +1,17 @@
+{
+  "data_dir": "data/GLIF_network",
+  "files": {
+    "network": "network_dat.pkl",
+    "nodes": "network/v1_nodes.h5",
+    "node_types": "network/v1_node_types.csv",
+    "lgn_input": "input_dat.pkl",
+    "lgn_csv": "lgn_full_col_cells_3.csv",
+    "natural_images": "vcdni_img_10class.h5",
+    "vcd_rates": "garrett_firing_rates.pkl",
+    "ibl_rates": "ibl_rl_firing_rate.pkl"
+  },
+  "lgn_cache": ".cache/lgn",
+  "lgn_demo_movie": "data/lgn_example.npy",
+  "lgn_reference_activity": "data/lgn_reference.h5",
+  "lgn_demo_plot": "results/lgn_example.png"
+}

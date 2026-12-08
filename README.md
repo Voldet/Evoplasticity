@@ -1,13 +1,11 @@
 # Evoplasticity
 
-https://github.com/user-attachments/assets/b20e7d8c-152a-4374-a786-bbcb908a6bef
-
 Evolutionary discovery of synaptic plasticity rules in a biologically grounded GLIF3 mouse visual cortical network.
 
 - **Rediscovery:** recover Oja, STDP, and reward-modulated STDP (R-STDP) rules from synthetic neural activity.
-- **Discovery:** search for plasticity rules for grating and natural-image visual change detection (VCD), and IBL continual decision-making.
+- **Discovery:** discover task-driven plasticity rules that enable a biologically realistic V1 model to learn visual change detection (VCD) with gratings and natural images, as well as continual decision-making.
 
-After cloning, run the configuration and experiment commands from the repository root.
+https://github.com/user-attachments/assets/58835c6e-471e-4419-a14b-fa44940e8fa7
 
 ## Install the environment
 

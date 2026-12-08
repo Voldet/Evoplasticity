@@ -1,5 +1,7 @@
 # Evoplasticity
 
+https://github.com/user-attachments/assets/b20e7d8c-152a-4374-a786-bbcb908a6bef
+
 Evolutionary discovery of synaptic plasticity rules in a biologically grounded GLIF3 mouse visual cortical network.
 
 - **Rediscovery:** recover Oja, STDP, and reward-modulated STDP (R-STDP) rules from synthetic neural activity.
